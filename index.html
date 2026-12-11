@@ -7,176 +7,194 @@
   <link rel="stylesheet" href="assets/styles.css" />
 </head>
 <body>
-  <header class="site-header">
-    <div class="container nav-wrap">
-      <a class="brand" href="index.html">INCOMEC <span>Ingeniería SAS</span></a>
+  <header class="site">
+    <nav class="nav">
+      <a class="wordmark" href="index.html">INCOMEC <span>Ingeniería SAS</span></a>
       <button class="navtoggle" aria-label="Abrir menú">MENÚ</button>
-      <nav class="navlinks">
-        <a href="index.html" class="active">Inicio</a>
-        <a href="servicios.html">Servicios</a>
-        <a href="productos.html">Productos</a>
-        <a href="sectores.html">Sectores</a>
-        <a href="contacto.html">Contacto</a>
-      </nav>
-    </div>
+      <ul class="navlinks">
+        <li><a href="index.html" class="active">Inicio</a></li>
+        <li><a href="servicios.html">Servicios</a></li>
+        <li><a href="productos.html">Productos</a></li>
+        <li><a href="sectores.html">Sectores</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
   </header>
 
   <main>
-    <section class="hero reveal">
+    <section class="hero blueprint crosshairs">
       <div class="container">
-        <p class="eyebrow">Incomec Ingeniería SAS · Aguazul, Casanare · Cobertura Orinoquía</p>
-        <h1>Ingeniería civil, mecatrónica y suministros que impulsan el Llano.</h1>
-        <p class="lead">
-          Obras civiles, infraestructura vial, energía solar fotovoltaica, automatización, pesaje industrial, calibración acreditada y suministros integrales para el sector público y privado de Casanare y la Orinoquía.
+        <span class="eyebrow">Incomec Ingeniería SAS · Aguazul, Casanare</span>
+        <h1>Ingeniería civil, mecatrónica y suministros que sostienen el Llano.</h1>
+        <p style="max-width: 680px; font-size: 1.12rem; color: var(--text);">
+          Obras civiles, infraestructura vial, energía solar fotovoltaica, automatización, pesaje industrial, calibración acreditada y suministros integrales para las empresas y entidades que mueven a Casanare y la Orinoquía.
         </p>
-        <div class="pills">
-          <span>Obras civiles y vías</span>
-          <span>Energía solar y redes eléctricas</span>
-          <span>Automatización y pesaje</span>
-          <span>Calibración ONAC</span>
-          <span>Suministros multisectoriales</span>
+        <div class="hero-tags">
+          <span class="tag">Obras civiles y vías</span>
+          <span class="tag">Energía solar y acometidas</span>
+          <span class="tag">Pesaje y metrología</span>
+          <span class="tag">Calibración ONAC</span>
+          <span class="tag">Automatización</span>
+          <span class="tag">Suministros multisectoriales</span>
         </div>
-        <div class="cta-row">
-          <a class="btn primary" href="servicios.html">Ver servicios</a>
-          <a class="btn secondary" href="contacto.html">Contáctenos</a>
+        <div style="display: flex; gap: 14px; flex-wrap: wrap; margin-top: 34px;">
+          <a class="btn btn-primary" href="servicios.html">Ver servicios</a>
+          <a class="btn btn-outline-dark" href="contacto.html">Contáctenos</a>
         </div>
       </div>
     </section>
 
-    <section class="about reveal">
+    <div class="scale" aria-hidden="true">
+      <span class="scale-label">ESCALA 1:1 · CASANARE / ORINOQUÍA</span>
+    </div>
+
+    <section class="reveal">
       <div class="container">
-        <span class="tag">Quiénes somos</span>
-        <h2>Una sola empresa para todo el ciclo de ingeniería y abastecimiento</h2>
-        <p>
-          Incomec Ingeniería SAS nace en Aguazul, Casanare, integrando ingeniería civil, ingeniería mecatrónica y gestión comercial de suministros para atender proyectos de principio a fin: desde la construcción y mantenimiento de vías, parques o edificaciones, hasta la instalación de sistemas solares fotovoltaicos, automatización industrial, calibración metrológica y abastecimiento institucional.
+        <div class="section-head">
+          <span class="eyebrow">Quiénes somos</span>
+          <h2>Una sola empresa para todo el ciclo de ingeniería y abastecimiento</h2>
+        </div>
+        <p style="max-width: 780px; font-size: 1.06rem;">
+          Incomec Ingeniería SAS nace en Aguazul, Casanare, integrando ingeniería civil, ingeniería mecatrónica y abastecimiento multisectorial para acompañar proyectos públicos y privados de principio a fin: desde la construcción y mantenimiento de vías, parques o edificaciones, hasta la instalación de sistemas solares fotovoltaicos, automatización de plantas, calibración metrológica y suministro institucional.
         </p>
       </div>
     </section>
 
-    <section class="lines reveal">
+    <section class="reveal" style="padding-top: 20px;">
       <div class="container">
-        <span class="tag">Nuestras líneas</span>
-        <h2>Siete frentes, un mismo estándar técnico</h2>
+        <div class="section-head">
+          <span class="eyebrow">Nuestras líneas</span>
+          <h2>Siete frentes, un mismo estándar técnico</h2>
+        </div>
 
-        <div class="grid">
+        <div class="grid grid-3">
           <article class="card reveal">
-            <span class="code">L.01</span>
+            <span class="ref">L.01</span>
             <h3>Obras civiles, vías y urbanismo</h3>
-            <p>Diseño, construcción y mantenimiento de vías, puentes, estructuras, edificaciones, parques, espacio público e instalaciones industriales (silos y tolvas).</p>
+            <p>Construcción y mantenimiento de vías, estructuras, edificaciones, parques, espacio público e instalaciones industriales (silos y tolvas).</p>
           </article>
 
           <article class="card reveal">
-            <span class="code">L.02</span>
+            <span class="ref">L.02</span>
             <h3>Energía solar y redes eléctricas</h3>
-            <p>Diseño, suministro e instalación de sistemas solares fotovoltaicos, acometidas eléctricas de baja y media tensión, iluminación y tableros eléctricos.</p>
+            <p>Diseño, suministro e instalación de sistemas solares fotovoltaicos, acometidas eléctricas de baja y media tensión y tableros eléctricos.</p>
           </article>
 
           <article class="card reveal">
-            <span class="code">L.03</span>
-            <h3>Automatización y control</h3>
-            <p>Integración con PC y PLC, diseño e instalación de gabinetes eléctricos, instrumentación y automatización de procesos industriales.</p>
-          </article>
-
-          <article class="card reveal">
-            <span class="code">L.04</span>
+            <span class="ref">L.03</span>
             <h3>Pesaje y metrología</h3>
-            <p>Básculas industriales, camioneras, de plataforma y tipo gancho, celdas de carga, indicadores y controladores de alta precisión.</p>
+            <p>Básculas industriales, camioneras, de plataforma y tipo gancho, celdas de carga, indicadores y controladores.</p>
           </article>
 
           <article class="card reveal">
-            <span class="code">L.05</span>
+            <span class="ref">L.04</span>
             <h3>Calibración acreditada</h3>
-            <p>Calibración metrológica con trazabilidad certificada y gestión mediante laboratorios aliados acreditados ante el ONAC bajo norma ISO/IEC 17025.</p>
+            <p>Fuerza, peso, presión, temperatura, longitud, torque y magnitudes eléctricas con trazabilidad y respaldo de laboratorios acreditados ONAC.</p>
           </article>
 
           <article class="card reveal">
-            <span class="code">L.06</span>
+            <span class="ref">L.05</span>
+            <h3>Automatización y gabinetes</h3>
+            <p>Integración con PC y PLC, diseño e instalación de gabinetes eléctricos y control automatizado de procesos.</p>
+          </article>
+
+          <article class="card reveal">
+            <span class="ref">L.06</span>
             <h3>Mantenimiento y repuestos</h3>
-            <p>Mantenimiento preventivo y correctivo de maquinaria, motores, sistemas de pesaje e infraestructura, con soporte técnico en sitio.</p>
+            <p>Mantenimiento preventivo y correctivo de motores, maquinaria industrial y equipos de pesaje, con soporte técnico en sitio.</p>
           </article>
 
           <article class="card reveal">
-            <span class="code">L.07</span>
+            <span class="ref">L.07</span>
             <h3>Suministros multisectoriales</h3>
-            <p>Abastecimiento integral de equipos tecnológicos, ferretería, materiales de construcción, insumos agrícolas, empaques y papelería para entidades públicas y privadas.</p>
+            <p>Abastecimiento de equipos tecnológicos, ferretería, materiales de construcción, insumos agrícolas, empaques y papelería para el sector público y privado.</p>
           </article>
         </div>
       </div>
     </section>
 
-    <section class="sectors-preview reveal">
+    <section class="blueprint crosshairs reveal">
       <div class="container">
-        <span class="tag">Sectores</span>
-        <h2>Diseñado para el Llano productivo y el desarrollo regional</h2>
-        <p>Cuatro sectores estratégicos con soluciones técnicas a la medida.</p>
+        <div class="section-head">
+          <span class="eyebrow">Sectores</span>
+          <h2>Diseñado para el Llano productivo y el desarrollo regional</h2>
+          <p>Cuatro sectores estratégicos con soluciones técnicas y comerciales a la medida.</p>
+        </div>
 
-        <div class="grid">
+        <div class="grid grid-2">
           <article class="card reveal">
-            <span class="code">S.01</span>
+            <span class="ref">S.01</span>
             <h3>Arrocero</h3>
-            <p>Básculas camioneras, ensacado, clasificación por peso, obras civiles en molinos y trazabilidad de lote.</p>
+            <p>Básculas camioneras, ensacado, clasificación por peso, obras civiles en molinos, energía solar y trazabilidad de lote.</p>
           </article>
 
           <article class="card reveal">
-            <span class="code">S.02</span>
+            <span class="ref">S.02</span>
             <h3>Palma de aceite</h3>
-            <p>Pesaje de RFF, automatización de planta extractora, gabinetes eléctricos y mantenimiento estructural.</p>
+            <p>Pesaje de RFF, automatización de planta extractora, gabinetes eléctricos y mantenimiento vial e industrial.</p>
           </article>
 
           <article class="card reveal">
-            <span class="code">S.03</span>
-            <h3>Ganadero</h3>
-            <p>Básculas de plataforma y tipo gancho, indicadores IP68, sistemas solares en finca y trazabilidad.</p>
+            <span class="ref">S.03</span>
+            <h3>Ganadero y agroindustrial</h3>
+            <p>Básculas de plataforma y tipo gancho, indicadores IP68, sistemas solares en finca, empaques grado alimenticio e insumos agropecuarios.</p>
           </article>
 
           <article class="card reveal">
-            <span class="code">S.04</span>
+            <span class="ref">S.04</span>
             <h3>Sector Público e Infraestructura</h3>
-            <p>Contratación estatal, mantenimiento vial, parques, edificaciones, energía solar y suministros institucionales en la Orinoquía.</p>
+            <p>Contratación estatal, mantenimiento vial, parques, edificaciones, energía solar fotovoltaica y suministros institucionales en la Orinoquía.</p>
           </article>
         </div>
 
-        <div class="cta-row">
-          <a class="btn secondary" href="sectores.html">Ver el detalle por sector</a>
+        <div style="margin-top: 32px;">
+          <a class="btn btn-outline-dark" href="sectores.html">Ver el detalle por sector</a>
         </div>
       </div>
     </section>
 
-    <section class="cta-banner reveal">
+    <section class="blueprint-dark reveal">
       <div class="container">
-        <h2>¿Listos para ejecutar o cotizar su próximo proyecto?</h2>
-        <p>Cuéntenos qué obra, equipo o suministro necesitan y les respondemos con una propuesta técnica y comercial.</p>
-        <a class="btn primary" href="contacto.html">Escribir a Incomec</a>
+        <span class="eyebrow" style="color: var(--amber);">Cotizaciones y licitaciones</span>
+        <h2 style="color: var(--text-on-dark); max-width: 680px;">¿Listos para ejecutar o calibrar su próximo proyecto?</h2>
+        <p style="color: var(--text-on-dark-soft); max-width: 580px; margin-bottom: 28px;">
+          Cuéntenos qué obra, equipo, calibración o suministro necesitan y les respondemos con una propuesta técnica y comercial.
+        </p>
+        <a class="btn btn-primary" href="contacto.html">Escribir a Incomec</a>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container footer-grid">
-      <div>
-        <h4>INCOMEC INGENIERÍA SAS</h4>
-        <p>Ingeniería civil, mecatrónica, energía solar, metrología y suministros integrales para la Orinoquía.</p>
+  <footer class="blueprint-dark" style="padding: 64px 0 36px; border-top: 1px solid rgba(233,238,239,0.12); color: var(--text-on-dark-soft);">
+    <div class="container">
+      <div class="grid grid-3" style="margin-bottom: 42px;">
+        <div>
+          <h4 style="color: var(--text-on-dark); letter-spacing: 0.04em;">INCOMEC INGENIERÍA SAS</h4>
+          <p style="color: var(--text-on-dark-soft); font-size: 0.95rem;">
+            Ingeniería civil, mecatrónica, energía solar, metrología y suministros integrales para la industria y el sector público del Llano.
+          </p>
+        </div>
+        <div>
+          <h4 style="color: var(--amber); font-family: var(--f-mono); font-size: 0.8rem; letter-spacing: 0.12em;">NAVEGACIÓN</h4>
+          <ul style="list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; font-family: var(--f-mono); font-size: 0.82rem;">
+            <li><a href="servicios.html" style="text-decoration: none;">Servicios</a></li>
+            <li><a href="productos.html" style="text-decoration: none;">Productos</a></li>
+            <li><a href="sectores.html" style="text-decoration: none;">Sectores</a></li>
+            <li><a href="contacto.html" style="text-decoration: none;">Contacto</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 style="color: var(--amber); font-family: var(--f-mono); font-size: 0.8rem; letter-spacing: 0.12em;">UBICACIÓN</h4>
+          <ul style="list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; font-family: var(--f-mono); font-size: 0.82rem;">
+            <li>Calle 21A # 8A-15 · Aguazul, Casanare</li>
+            <li>+57 313 417 8891</li>
+            <li>contacto@incomecingenieria.com</li>
+          </ul>
+        </div>
       </div>
-      <div>
-        <h4>NAVEGACIÓN</h4>
-        <ul>
-          <li><a href="servicios.html">Servicios</a></li>
-          <li><a href="productos.html">Productos</a></li>
-          <li><a href="sectores.html">Sectores</a></li>
-          <li><a href="contacto.html">Contacto</a></li>
-        </ul>
+      <div style="border-top: 1px solid rgba(233,238,239,0.12); padding-top: 22px; font-family: var(--f-mono); font-size: 0.72rem; letter-spacing: 0.1em; color: var(--text-on-dark-soft);">
+        © 2026 INCOMEC INGENIERÍA SAS · AGUAZUL · CASANARE · COLOMBIA
       </div>
-      <div>
-        <h4>UBICACIÓN Y CONTACTO</h4>
-        <ul>
-          <li>Calle 21A # 8A-15, Aguazul, Casanare, Colombia</li>
-          <li>Tel: +57 313 417 8891</li>
-          <li>Correo: contacto@incomecingenieria.com</li>
-        </ul>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <p>© 2026 INCOMEC INGENIERÍA SAS · AGUAZUL · CASANARE · COLOMBIA</p>
     </div>
   </footer>
 

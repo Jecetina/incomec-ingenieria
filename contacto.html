@@ -7,84 +7,94 @@
   <link rel="stylesheet" href="assets/styles.css" />
 </head>
 <body>
-  <header class="site-header">
-    <div class="container nav-wrap">
-      <a class="brand" href="index.html">INCOMEC <span>Ingeniería SAS</span></a>
+  <header class="site">
+    <nav class="nav">
+      <a class="wordmark" href="index.html">INCOMEC <span>Ingeniería SAS</span></a>
       <button class="navtoggle" aria-label="Abrir menú">MENÚ</button>
-      <nav class="navlinks">
-        <a href="index.html">Inicio</a>
-        <a href="servicios.html">Servicios</a>
-        <a href="productos.html">Productos</a>
-        <a href="sectores.html">Sectores</a>
-        <a href="contacto.html" class="active">Contacto</a>
-      </nav>
-    </div>
+      <ul class="navlinks">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="servicios.html">Servicios</a></li>
+        <li><a href="productos.html">Productos</a></li>
+        <li><a href="sectores.html">Sectores</a></li>
+        <li><a href="contacto.html" class="active">Contacto</a></li>
+      </ul>
+    </nav>
   </header>
 
   <main>
-    <section class="page-hero reveal">
+    <section class="hero blueprint crosshairs" style="padding: 84px 0 68px;">
       <div class="container">
-        <span class="tag">Contacto</span>
+        <span class="eyebrow">Contacto</span>
         <h1>Hablemos de su proyecto.</h1>
       </div>
     </section>
 
-    <section class="contact-info reveal">
-      <div class="container grid">
-        <div class="card">
-          <h2>Canales directos</h2>
-          <p>Escríbanos contando qué obra, equipo, calibración o suministro les interesa y les respondemos con una propuesta técnica y comercial.</p>
-          <ul>
-            <li><strong>Ubicación:</strong> Calle 21A # 8A-15, Aguazul, Casanare, Colombia (Cobertura Yopal y toda la Orinoquía)</li>
-            <li><strong>Teléfono / WhatsApp:</strong> +57 313 417 8891</li>
-            <li><strong>Correo electrónico:</strong> contacto@incomecingenieria.com</li>
-            <li><strong>Horario de atención:</strong> Lunes a viernes: 7:30 a.m. – 5:30 p.m. | Sábados: 8:00 a.m. – 12:00 m.</li>
-          </ul>
-          <div class="cta-row">
-            <a class="btn primary" href="mailto:contacto@incomecingenieria.com">Escribir un correo</a>
-          </div>
-        </div>
+    <div class="scale" aria-hidden="true">
+      <span class="scale-label">AGUAZUL · YOPAL · CASANARE · ORINOQUÍA</span>
+    </div>
 
-        <div class="card">
-          <h3>Antes de escribirnos, tenga a la mano:</h3>
-          <ul>
-            <li>Sector o tipo de operación (público, infraestructura, arroz, palma, ganado u otro)</li>
-            <li>Obra, equipo, servicio o suministro de interés</li>
-            <li>Ciudad o municipio donde se requiere la ejecución o entrega</li>
-            <li>Plazo o urgencia del proyecto</li>
-          </ul>
-          <p>Así podemos preparar una respuesta técnica más precisa desde el primer contacto.</p>
+    <section class="reveal">
+      <div class="container">
+        <div class="grid grid-2">
+          <div class="card">
+            <span class="ref">CANALES</span>
+            <h2>Canales directos</h2>
+            <p>Escríbanos contando qué obra, equipo, calibración o suministro les interesa y les respondemos con una propuesta técnica y comercial.</p>
+            <ul style="list-style: none; padding: 0; margin: 22px 0; display: grid; gap: 14px; font-family: var(--f-mono); font-size: 0.85rem; color: var(--text);">
+              <li><strong style="color: var(--steel);">UBICACIÓN:</strong> Calle 21A # 8A-15, Aguazul, Casanare, Colombia</li>
+              <li><strong style="color: var(--steel);">TELÉFONO / WHATSAPP:</strong> +57 313 417 8891</li>
+              <li><strong style="color: var(--steel);">CORREO:</strong> contacto@incomecingenieria.com</li>
+              <li><strong style="color: var(--steel);">HORARIO:</strong> Lun–Vie 7:30 a.m. – 5:30 p.m. · Sáb 8:00 a.m. – 12:00 m.</li>
+            </ul>
+            <a class="btn btn-primary" href="mailto:contacto@incomecingenieria.com">Escribir un correo</a>
+          </div>
+
+          <div class="card">
+            <span class="ref">GUÍA</span>
+            <h3>Antes de escribirnos, tenga a la mano:</h3>
+            <ul style="padding-left: 18px; color: var(--text-soft); display: grid; gap: 10px; margin-top: 16px;">
+              <li>Sector o tipo de operación (público, infraestructura, arroz, palma, ganado u otro)</li>
+              <li>Obra, equipo, servicio o suministro de interés</li>
+              <li>Ciudad o municipio donde se requiere la ejecución o entrega</li>
+              <li>Plazo o urgencia del proyecto</li>
+            </ul>
+            <p style="margin-top: 18px;">Así podemos preparar una respuesta técnica más precisa desde el primer contacto.</p>
+          </div>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container footer-grid">
-      <div>
-        <h4>INCOMEC INGENIERÍA SAS</h4>
-        <p>Ingeniería civil, mecatrónica, energía solar, metrología y suministros integrales para la Orinoquía.</p>
+  <footer class="blueprint-dark" style="padding: 64px 0 36px; border-top: 1px solid rgba(233,238,239,0.12); color: var(--text-on-dark-soft);">
+    <div class="container">
+      <div class="grid grid-3" style="margin-bottom: 42px;">
+        <div>
+          <h4 style="color: var(--text-on-dark); letter-spacing: 0.04em;">INCOMEC INGENIERÍA SAS</h4>
+          <p style="color: var(--text-on-dark-soft); font-size: 0.95rem;">
+            Ingeniería civil, mecatrónica, energía solar, metrología y suministros integrales para la industria y el sector público del Llano.
+          </p>
+        </div>
+        <div>
+          <h4 style="color: var(--amber); font-family: var(--f-mono); font-size: 0.8rem; letter-spacing: 0.12em;">NAVEGACIÓN</h4>
+          <ul style="list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; font-family: var(--f-mono); font-size: 0.82rem;">
+            <li><a href="servicios.html" style="text-decoration: none;">Servicios</a></li>
+            <li><a href="productos.html" style="text-decoration: none;">Productos</a></li>
+            <li><a href="sectores.html" style="text-decoration: none;">Sectores</a></li>
+            <li><a href="contacto.html" style="text-decoration: none;">Contacto</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 style="color: var(--amber); font-family: var(--f-mono); font-size: 0.8rem; letter-spacing: 0.12em;">UBICACIÓN</h4>
+          <ul style="list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; font-family: var(--f-mono); font-size: 0.82rem;">
+            <li>Calle 21A # 8A-15 · Aguazul, Casanare</li>
+            <li>+57 313 417 8891</li>
+            <li>contacto@incomecingenieria.com</li>
+          </ul>
+        </div>
       </div>
-      <div>
-        <h4>NAVEGACIÓN</h4>
-        <ul>
-          <li><a href="servicios.html">Servicios</a></li>
-          <li><a href="productos.html">Productos</a></li>
-          <li><a href="sectores.html">Sectores</a></li>
-          <li><a href="contacto.html">Contacto</a></li>
-        </ul>
+      <div style="border-top: 1px solid rgba(233,238,239,0.12); padding-top: 22px; font-family: var(--f-mono); font-size: 0.72rem; letter-spacing: 0.1em; color: var(--text-on-dark-soft);">
+        © 2026 INCOMEC INGENIERÍA SAS · AGUAZUL · CASANARE · COLOMBIA
       </div>
-      <div>
-        <h4>UBICACIÓN Y CONTACTO</h4>
-        <ul>
-          <li>Calle 21A # 8A-15, Aguazul, Casanare, Colombia</li>
-          <li>Tel: +57 313 417 8891</li>
-          <li>Correo: contacto@incomecingenieria.com</li>
-        </ul>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <p>© 2026 INCOMEC INGENIERÍA SAS · AGUAZUL · CASANARE · COLOMBIA</p>
     </div>
   </footer>
 

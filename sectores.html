@@ -7,53 +7,59 @@
   <link rel="stylesheet" href="assets/styles.css" />
 </head>
 <body>
-  <header class="site-header">
-    <div class="container nav-wrap">
-      <a class="brand" href="index.html">INCOMEC <span>Ingeniería SAS</span></a>
+  <header class="site">
+    <nav class="nav">
+      <a class="wordmark" href="index.html">INCOMEC <span>Ingeniería SAS</span></a>
       <button class="navtoggle" aria-label="Abrir menú">MENÚ</button>
-      <nav class="navlinks">
-        <a href="index.html">Inicio</a>
-        <a href="servicios.html">Servicios</a>
-        <a href="productos.html">Productos</a>
-        <a href="sectores.html" class="active">Sectores</a>
-        <a href="contacto.html">Contacto</a>
-      </nav>
-    </div>
+      <ul class="navlinks">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="servicios.html">Servicios</a></li>
+        <li><a href="productos.html">Productos</a></li>
+        <li><a href="sectores.html" class="active">Sectores</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
   </header>
 
   <main>
-    <section class="page-hero reveal">
+    <section class="hero blueprint crosshairs" style="padding: 84px 0 68px;">
       <div class="container">
-        <span class="tag">Sectores</span>
+        <span class="eyebrow">Sectores</span>
         <h1>Cuatro sectores estratégicos, un mismo compromiso técnico.</h1>
       </div>
     </section>
 
-    <section class="sector-detail reveal">
+    <div class="scale" aria-hidden="true">
+      <span class="scale-label">AGROINDUSTRIA · INFRAESTRUCTURA · SECTOR PÚBLICO</span>
+    </div>
+
+    <section class="reveal">
       <div class="container">
-        <span class="code">S.01</span>
-        <h2>Sector Arrocero</h2>
-        <p>Acompañamos al productor y al molino arrocero en el control de peso, infraestructura y energía desde la cosecha hasta el despacho, con equipos robustos y trazabilidad metrológica confiable.</p>
-        <div class="grid">
+        <div class="section-head">
+          <span class="eyebrow">S.01</span>
+          <h2>Sector Arrocero</h2>
+          <p>Acompañamos al productor y al molino arrocero en el control de peso, infraestructura y energía desde la cosecha hasta el despacho, con equipos robustos y trazabilidad metrológica confiable.</p>
+        </div>
+        <div class="grid grid-3">
           <div class="card">
             <h3>Pesaje y obra en molino</h3>
-            <ul>
+            <ul style="padding-left: 18px; color: var(--text-soft); display: grid; gap: 6px;">
               <li>Básculas camioneras en campo y molino</li>
               <li>Obras civiles, fosos, silos y tolvas</li>
-              <li>Sistemas solares fotovoltaicos para reducción de costos energéticos</li>
+              <li>Sistemas solares fotovoltaicos para molinos</li>
             </ul>
           </div>
           <div class="card">
             <h3>Empaque y despacho</h3>
-            <ul>
+            <ul style="padding-left: 18px; color: var(--text-soft); display: grid; gap: 6px;">
               <li>Ensacadoras (5 kg–50 kg, hasta 900 sacos/h)</li>
-              <li>Pesaje, empaque termoencogible y etiquetado automático</li>
+              <li>Pesaje, empaque termoencogible y etiquetado</li>
               <li>Clasificadoras por peso</li>
             </ul>
           </div>
           <div class="card">
             <h3>Metrología y gestión</h3>
-            <ul>
+            <ul style="padding-left: 18px; color: var(--text-soft); display: grid; gap: 6px;">
               <li>Calibración periódica con respaldo ONAC</li>
               <li>Mantenimiento preventivo y correctivo</li>
               <li>Software de trazabilidad de lote</li>
@@ -63,15 +69,17 @@
       </div>
     </section>
 
-    <section class="sector-detail reveal">
+    <section class="blueprint reveal">
       <div class="container">
-        <span class="code">S.02</span>
-        <h2>Sector Palma de Aceite</h2>
-        <p>Soluciones de pesaje, automatización e infraestructura para plantas de beneficio, desde la recepción del racimo de fruta fresca (RFF) hasta el control de proceso en planta extractora.</p>
-        <div class="grid">
+        <div class="section-head">
+          <span class="eyebrow">S.02</span>
+          <h2>Sector Palma de Aceite</h2>
+          <p>Soluciones de pesaje, automatización e infraestructura para plantas de beneficio, desde la recepción del racimo de fruta fresca (RFF) hasta el control de proceso en planta extractora.</p>
+        </div>
+        <div class="grid grid-3">
           <div class="card">
             <h3>Pesaje de fruta</h3>
-            <ul>
+            <ul style="padding-left: 18px; color: var(--text-soft); display: grid; gap: 6px;">
               <li>Básculas camioneras para RFF</li>
               <li>Celdas de carga para tolvas y tanques</li>
               <li>Indicadores para línea de extracción</li>
@@ -79,15 +87,15 @@
           </div>
           <div class="card">
             <h3>Automatización y energía</h3>
-            <ul>
+            <ul style="padding-left: 18px; color: var(--text-soft); display: grid; gap: 6px;">
               <li>Control con PC y PLC, puntos de corte</li>
-              <li>Gabinetes eléctricos y acometidas de baja y media tensión</li>
+              <li>Gabinetes eléctricos y acometidas eléctricas</li>
               <li>Conectividad RS232/485, RJ45, WiFi</li>
             </ul>
           </div>
           <div class="card">
             <h3>Metrología y soporte</h3>
-            <ul>
+            <ul style="padding-left: 18px; color: var(--text-soft); display: grid; gap: 6px;">
               <li>Calibración y mantenimiento de básculas y motores</li>
               <li>Dinamómetros para control de calidad</li>
               <li>Mantenimiento vial e industrial en planta</li>
@@ -97,15 +105,17 @@
       </div>
     </section>
 
-    <section class="sector-detail reveal">
+    <section class="reveal">
       <div class="container">
-        <span class="code">S.03</span>
-        <h2>Sector Ganadero y Agroindustrial</h2>
-        <p>Equipos, suministros e infraestructura para el manejo de ganado en pie y en canal, con protección para ambientes exigentes y soluciones energéticas autónomas.</p>
-        <div class="grid">
+        <div class="section-head">
+          <span class="eyebrow">S.03</span>
+          <h2>Sector Ganadero y Agroindustrial</h2>
+          <p>Equipos, suministros e infraestructura para el manejo de ganado en pie y en canal, con protección para ambientes exigentes y soluciones energéticas autónomas.</p>
+        </div>
+        <div class="grid grid-3">
           <div class="card">
             <h3>Ganado en pie</h3>
-            <ul>
+            <ul style="padding-left: 18px; color: var(--text-soft); display: grid; gap: 6px;">
               <li>Básculas de plataforma (30 kg–10 t)</li>
               <li>Básculas camioneras y obras de corrales</li>
               <li>Indicadores IP68 para ambientes húmedos</li>
@@ -113,17 +123,17 @@
           </div>
           <div class="card">
             <h3>Frigoríficos y agroindustria</h3>
-            <ul>
+            <ul style="padding-left: 18px; color: var(--text-soft); display: grid; gap: 6px;">
               <li>Básculas tipo gancho (50 kg–1 t)</li>
-              <li>Empaques plásticos grado alimenticio y controladores</li>
+              <li>Empaques plásticos grado alimenticio</li>
               <li>Celdas de carga IP65–IP69K</li>
             </ul>
           </div>
           <div class="card">
             <h3>Energía, suministros y trazabilidad</h3>
-            <ul>
-              <li>Sistemas solares fotovoltaicos aislados para fincas</li>
-              <li>Suministro de fertilizantes e insumos agropecuarios</li>
+            <ul style="padding-left: 18px; color: var(--text-soft); display: grid; gap: 6px;">
+              <li>Sistemas solares fotovoltaicos aislados en finca</li>
+              <li>Fertilizantes e insumos agropecuarios</li>
               <li>Calibración, mantenimiento y software ganadero</li>
             </ul>
           </div>
@@ -131,74 +141,82 @@
       </div>
     </section>
 
-    <section class="sector-detail reveal">
+    <section class="blueprint reveal">
       <div class="container">
-        <span class="code">S.04</span>
-        <h2>Sector Público e Infraestructura</h2>
-        <p>Ejecución de contratos de obra civil, energía limpia, mantenimiento técnico y suministro multisectorial para alcaldías, gobernaciones, entidades descentralizadas y empresas de servicios públicos en la Orinoquía.</p>
-        <div class="grid">
+        <div class="section-head">
+          <span class="eyebrow">S.04</span>
+          <h2>Sector Público e Infraestructura</h2>
+          <p>Ejecución de contratos de obra civil, energía limpia, mantenimiento técnico y suministro multisectorial para alcaldías, gobernaciones y entidades públicas en la Orinoquía.</p>
+        </div>
+        <div class="grid grid-3">
           <div class="card">
             <h3>Obras civiles y urbanismo</h3>
-            <ul>
-              <li>Mantenimiento y mejoramiento de vías urbanas y terciarias</li>
-              <li>Construcción y adecuación de edificaciones, parques y espacio público</li>
-              <li>Estructuras metálicas, en concreto y obras de saneamiento</li>
+            <ul style="padding-left: 18px; color: var(--text-soft); display: grid; gap: 6px;">
+              <li>Mantenimiento y mejoramiento de vías</li>
+              <li>Construcción y adecuación de edificaciones y parques</li>
+              <li>Estructuras metálicas, en concreto y urbanismo</li>
             </ul>
           </div>
           <div class="card">
             <h3>Energía solar y redes</h3>
-            <ul>
-              <li>Sistemas solares fotovoltaicos para sedes institucionales y zonas rurales</li>
-              <li>Acometidas eléctricas, alumbrado y tableros de distribución</li>
-              <li>Mantenimiento electromecánico de equipos y plantas</li>
+            <ul style="padding-left: 18px; color: var(--text-soft); display: grid; gap: 6px;">
+              <li>Sistemas solares fotovoltaicos institucionales</li>
+              <li>Acometidas eléctricas, alumbrado y tableros</li>
+              <li>Mantenimiento electromecánico de equipos</li>
             </ul>
           </div>
           <div class="card">
             <h3>Suministros institucionales</h3>
-            <ul>
-              <li>Equipos tecnológicos, cómputo, mobiliario y papelería</li>
+            <ul style="padding-left: 18px; color: var(--text-soft); display: grid; gap: 6px;">
+              <li>Equipos tecnológicos, cómputo y papelería</li>
               <li>Ferretería, materiales de construcción y dotaciones</li>
-              <li>Insumos agrícolas y programas de fomento productivo</li>
+              <li>Insumos agrícolas y fomento productivo</li>
             </ul>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="cta-banner reveal">
+    <section class="blueprint-dark reveal">
       <div class="container">
-        <h2>¿Tiene un proyecto público o privado en la Orinoquía?</h2>
-        <a class="btn primary" href="contacto.html">Contáctenos</a>
+        <h2 style="color: var(--text-on-dark);">¿No ve su sector aquí o requiere una propuesta pública o privada?</h2>
+        <div style="margin-top: 24px;">
+          <a class="btn btn-primary" href="contacto.html">Contáctenos</a>
+        </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container footer-grid">
-      <div>
-        <h4>INCOMEC INGENIERÍA SAS</h4>
-        <p>Ingeniería civil, mecatrónica, energía solar, metrología y suministros integrales para la Orinoquía.</p>
+  <footer class="blueprint-dark" style="padding: 64px 0 36px; border-top: 1px solid rgba(233,238,239,0.12); color: var(--text-on-dark-soft);">
+    <div class="container">
+      <div class="grid grid-3" style="margin-bottom: 42px;">
+        <div>
+          <h4 style="color: var(--text-on-dark); letter-spacing: 0.04em;">INCOMEC INGENIERÍA SAS</h4>
+          <p style="color: var(--text-on-dark-soft); font-size: 0.95rem;">
+            Ingeniería civil, mecatrónica, energía solar, metrología y suministros integrales para la industria y el sector público del Llano.
+          </p>
+        </div>
+        <div>
+          <h4 style="color: var(--amber); font-family: var(--f-mono); font-size: 0.8rem; letter-spacing: 0.12em;">NAVEGACIÓN</h4>
+          <ul style="list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; font-family: var(--f-mono); font-size: 0.82rem;">
+            <li><a href="servicios.html" style="text-decoration: none;">Servicios</a></li>
+            <li><a href="productos.html" style="text-decoration: none;">Productos</a></li>
+            <li><a href="sectores.html" style="text-decoration: none;">Sectores</a></li>
+            <li><a href="contacto.html" style="text-decoration: none;">Contacto</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 style="color: var(--amber); font-family: var(--f-mono); font-size: 0.8rem; letter-spacing: 0.12em;">UBICACIÓN</h4>
+          <ul style="list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; font-family: var(--f-mono); font-size: 0.82rem;">
+            <li>Calle 21A # 8A-15 · Aguazul, Casanare</li>
+            <li>+57 313 417 8891</li>
+            <li>contacto@incomecingenieria.com</li>
+          </ul>
+        </div>
       </div>
-      <div>
-        <h4>NAVEGACIÓN</h4>
-        <ul>
-          <li><a href="servicios.html">Servicios</a></li>
-          <li><a href="productos.html">Productos</a></li>
-          <li><a href="sectores.html">Sectores</a></li>
-          <li><a href="contacto.html">Contacto</a></li>
-        </ul>
+      <div style="border-top: 1px solid rgba(233,238,239,0.12); padding-top: 22px; font-family: var(--f-mono); font-size: 0.72rem; letter-spacing: 0.1em; color: var(--text-on-dark-soft);">
+        © 2026 INCOMEC INGENIERÍA SAS · AGUAZUL · CASANARE · COLOMBIA
       </div>
-      <div>
-        <h4>UBICACIÓN Y CONTACTO</h4>
-        <ul>
-          <li>Calle 21A # 8A-15, Aguazul, Casanare, Colombia</li>
-          <li>Tel: +57 313 417 8891</li>
-          <li>Correo: contacto@incomecingenieria.com</li>
-        </ul>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <p>© 2026 INCOMEC INGENIERÍA SAS · AGUAZUL · CASANARE · COLOMBIA</p>
     </div>
   </footer>
 
